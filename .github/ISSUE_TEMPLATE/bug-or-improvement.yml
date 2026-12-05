@@ -1,0 +1,31 @@
+name: Баг или предложение по репозиторию
+description: Сообщить о битой ссылке, опечатке или предложить улучшение инструкций для агента
+title: "[Предложение] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: К чему относится обращение?
+      options:
+        - "Инструкции для ИИ-агента (AGENTS.md / CLAUDE.md)"
+        - "Модель компетенций (competency-matrix.md)"
+        - "Структура репозитория / README / CONTRIBUTING"
+        - "Опечатка или битая ссылка"
+        - "Другое"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание проблемы или идеи
+      placeholder: Расскажи подробнее, где ошибка или что хочется улучшить...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Предлагаемое решение (если есть)
+      placeholder: Как, на твой взгляд, лучше это исправить или реализовать...

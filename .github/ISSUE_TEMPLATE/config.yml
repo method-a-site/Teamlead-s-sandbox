@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Прислать личную историю для нового кейса (Telegram)
+    url: https://t.me/sabelnikova_ai
+    about: Напиши автору в личные сообщения, если хочешь поделиться реальной рабочей ситуацией без публикации на GitHub.
